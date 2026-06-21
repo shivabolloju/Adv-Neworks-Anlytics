@@ -1,7 +1,8 @@
 # Adv-Neworks-Anlytics
 This is a Sales Performance Dashboard built using AdventureWorks retail sales data. The dashboard helps business stakeholders monitor revenue, profitability, order volume, returns, product performance, and sales trends over time.
 
-<img width="1074" height="607" alt="adv" src="https://github.com/user-attachments/assets/b0bac2e5-f0f0-45ec-bc01-35b3aef0f397" />
+<img width="1271" height="685" alt="adv" src="https://github.com/user-attachments/assets/94238f42-99f6-4846-b7cc-397ff428c219" />
+
 
 📊 Key Insights
 Revenue & Profitability
